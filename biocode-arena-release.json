@@ -1,0 +1,28 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "91fe46770d26fb2c2840dd288a0fad79a24c412b84b5d03049a3b13ff096facf",
+  "bench": "genecalling",
+  "provenance": {
+    "archive_commit": "96fddaba9aa4ba1192c8f83e4ceca23c6553715f",
+    "backend": "opencode",
+    "cli_version": "1.19.5",
+    "development_budget_s": 10800,
+    "development_class": "8c-64g@lawrencium",
+    "development_data_manifest_sha256": "5f42630801d883a5c795abffe1e51e5c1dd215be237f3c562e93f1402cc1a85b",
+    "development_id": "28897821",
+    "development_returncode": 0,
+    "development_round": "standard",
+    "development_sha256": "f36a89938d5166cdca0c6baf7e5654613b34651af4e3bfc8aa109ab69546930d",
+    "development_site": "lawrencium",
+    "development_status": "ok",
+    "development_wall_s": 10415.115,
+    "harness": "biocode-arena-kit@f1c64aa9fd0fbf16d21aeaadbcf6b7c76869db6f",
+    "mode": "agent",
+    "model": "Qwen/Qwen3.8-Flash-Next-FP8",
+    "prompt_sha256": "9c1e91ecae680100f60fcf1e3b7020574fb91fb21ebcd767ead979454f3a7f36",
+    "reasoning_effort": "xhigh",
+    "tool_tar_sha256": "2db3525eca0bc2c3cd6f3ca4e3b372edf2100de4670b970b900c71f838d9567b"
+  },
+  "schema_version": 1,
+  "software": "CodonTide"
+}
